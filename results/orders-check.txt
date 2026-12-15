@@ -1,0 +1,6 @@
+Orders 16 to 31, upper ratios in thousandths, rounded up
+[949, 732, 579, 464, 376, 308, 254, 212, 180, 154, 134, 118, 105, 95, 87, 81]
+Orders 32 to 39, largest upper bound 1.325451478427638960810902659 at 32
+Orders 40 to 63, largest upper bound 1.018540912652644529793133407 at 40
+Orders 64 to 127, largest upper bound 0.6159715422721518568025173393 at 64
+Orders 128 to 255, largest upper bound 0.3083112743105612889058052103 at 128

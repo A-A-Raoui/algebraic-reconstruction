@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper and identify the version of the code used."
+title: "Almost all trees are not algebraically reconstructible — computational verification"
+type: software
+authors:
+  - name: "Algebraic Reconstruction contributors"
+version: "1.0.0"
+license: MIT
+keywords:
+  - graph reconstruction
+  - graph invariants
+  - trees
+  - algebraic combinatorics
+preferred-citation:
+  type: article
+  status: preprint
+  authors:
+    - family-names: Raoui
+      given-names: A. A.
+  title: Almost all trees are not algebraically reconstructible
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25218613
+  url: https://doi.org/10.5281/zenodo.25218613

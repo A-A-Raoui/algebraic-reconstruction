@@ -1,0 +1,8 @@
+prime 1000003 rank 6 determinant 40
+row column pivot
+1 4 1
+2 1 2
+3 2 1000002
+4 3 1
+5 5 1000001
+6 6 10

@@ -1,0 +1,2 @@
+Uncovered edges, orders 3 to 14: [3, 6, 4, 9, 3, 10, 6, 9, 7, 6, 0, 7]
+Extensions through order 63 and order-ten weights verified.

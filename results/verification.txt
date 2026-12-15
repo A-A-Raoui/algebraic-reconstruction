@@ -1,0 +1,29 @@
+The inequality p > 1/8 is verified.
+n   types   split_rows   rank   nullity   exceptions   max_abs
+3 1 1 1 0 0 0
+All partitions: 3 vertices, 1 rows, rank 1
+4 2 2 2 0 0 0
+All partitions: 4 vertices, 2 rows, rank 2
+5 3 4 3 0 0 0
+All partitions: 5 vertices, 5 rows, rank 3
+6 6 8 6 0 0 0
+All partitions: 6 vertices, 10 rows, rank 6
+7 11 18 11 0 0 0
+All partitions: 7 vertices, 23 rows, rank 11
+8 23 37 23 0 0 0
+All partitions: 8 vertices, 48 rows, rank 23
+9 47 81 47 0 0 0
+All partitions: 9 vertices, 107 rows, rank 47
+10 106 178 106 0 0 0
+All partitions: 10 vertices, 235 rows, rank 106
+11 235 401 235 0 0 0
+All partitions: 11 vertices, 533 rows, rank 235
+12 551 916 550 1 105 120
+All partitions: 12 vertices, 1214 rows, rank 550
+All 1214 rows checked over the integers, including 739 meeting the support.
+Diameter five exceptions, columns 454 and 466, weights -1 and 1.
+Deletion ranks 488, 284 and 550 combined. The relation cancels on every row.
+13 1301 2139 1295 6 511 540
+All partitions: 13 vertices, 2833 rows, rank 1295
+14 3159 5066 3133 26 1907 5700
+15 7741 12203 7654 87 5814 39760

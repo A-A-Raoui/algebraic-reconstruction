@@ -1,0 +1,5 @@
+3927 rows, 1607 columns, 635859 nonzero entries.
+Free columns [1013, 1022, 1369, 1405, 1424, 1437]
+1022 [0, 1, -1, 0] maximum absolute entry 1 maximum residual 0
+1369 [0, 2, -1, -1] maximum absolute entry 2 maximum residual 0
+1437 [90, 65, -81, -74] maximum absolute entry 130 maximum residual 0

@@ -1,0 +1,4 @@
+prime 1000003 rank 2 determinant 1000002
+row column pivot
+1 1 2
+2 2 500001

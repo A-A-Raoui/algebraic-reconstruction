@@ -1,0 +1,3 @@
+4766 rooted trees, 551 unrooted trees, 105 nonzero entries.
+All 916 split residuals vanish over the integers.
+The 550 columns other than 466 are independent modulo 65537.
